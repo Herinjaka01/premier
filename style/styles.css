@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins", sans-serif;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: url(/assets/investvert.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.container {
+    position: relative;
+    width: 740px;
+    height: 420px; 
+    border: 2px solid #8afa56;
+    background: transparent;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.content {
+    position:absolute;
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.content h2 {
+    font-size: 35px;
+    color: #fff;
+    text-align: center;
+    font-weight: 600;
+}
+
+.content hr {
+    width: 80px;
+    height: 6px;
+    background: #8afa56;
+    border-radius: 25px;
+    margin-left: 39%;
+    margin-top: 10px;
+    border: 0;
+}
+
+.box {
+    width: 100%;
+    height: 60px;
+    margin: 10px;
+}
+
+.box input {
+    width: 100%;
+    height:100%;
+    background: transparent;
+    border: 0;
+    outline: none;
+    border-bottom:1px solid #8afa56;
+    color: #fff;
+    font-size: 18px;
+}
+
+::placeholder {
+    font-size: 18px;
+    color: #fff;
+}
+
+.btn {
+    width: 100%;
+    height: 50px;
+    background: #a7fc7f;
+    border: 0;
+    font-size : 18px;
+    letter-spacing: 3px;
+    border-radius: 40px;
+    margin: 30px 10px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.btn:hover {
+    background: #8afa56
+}
+
+.text {
+    position: absolute;
+    width: 150%;
+    height: 100%;
+    top: 0;
+    left: 80%;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 90px
+}
+
+.text h2 {
+    font-size: 35px;
+    color: #fff;
+    text-align: center;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.text p {
+    color: #fff;
+    font-size: 18px;
+    margin-top: 10px;
+    text-align: center;
+}
+
+.drop {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    top: 0;
+    left: 70%;
+    background-color: #8afa565b;
+    transform: rotate(12deg) skew(40deg);
+    transform-origin: bottom right;
+}
